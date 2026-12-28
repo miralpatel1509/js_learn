@@ -60,17 +60,3 @@ console.log(user.age);
 console.log(user.skill.length);
 console.log(user.skill[2]);
 console.log(user.city);
-
-// practice - 4
-const students = {
-    name: "Rahul",
-    age: 25
-};
-
-students = {
-    name: "Amit",
-    age: 30
-};
-
-console.log(students.name);
-console.log(typeof students);
