@@ -31,3 +31,14 @@ console.log(learn.charAt(0));
 let username = prompt("Enter a user name : ");
 let fullname = "@" + username + username.length
 console.log(fullname);
+
+
+for (let i = 1; i <= 5; i++) {
+    let row = "";
+
+    for (let j = 1; j <= i; j++) {
+        row = row + "*";
+    }
+
+    console.log(row);
+}
